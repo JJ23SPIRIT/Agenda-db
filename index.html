@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Welcome - Academic Portal</title>
+  <style>
+    /* USING YOUR EXACT COLOR PALETTE */
+    * { box-sizing: border-box; font-family: Arial, Helvetica, sans-serif; }
+    
+    body {
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+      background: linear-gradient(135deg, #1b5e20, #66bb6a);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+    }
+
+    .container {
+      background-color: #ffffff;
+      width: 100%;
+      max-width: 450px;
+      padding: 50px 30px;
+      border-radius: 10px;
+      border-top: 6px solid #000000;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+      text-align: center;
+    }
+
+    .welcome-emoji {
+      font-size: 60px;
+      margin-bottom: 20px;
+      display: block;
+    }
+
+    h1 {
+      color: #000000;
+      margin-bottom: 20px;
+      font-size: 32px;
+    }
+
+    p {
+      color: #333333;
+      font-size: 18px;
+      line-height: 1.6;
+      margin-bottom: 35px;
+    }
+
+    .wish-text {
+      color: #1b5e20;
+      font-weight: bold;
+      font-style: italic;
+    }
+
+    /* Your Exact Button Style */
+    .btn {
+      display: block;
+      width: 100%;
+      padding: 16px;
+      background-color: #2e7d32;
+      color: #ffffff;
+      text-decoration: none;
+      border-radius: 5px;
+      font-size: 18px;
+      font-weight: bold;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+      transition: all 0.3s ease;
+    }
+
+    .btn:hover {
+      background-color: #000000;
+      transform: translateY(-2px);
+    }
+
+    .footer {
+      margin-top: 30px;
+      font-size: 12px;
+      color: #999;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <span class="welcome-emoji">👋</span>
+    <h1>Welcome!</h1>
+    
+    <p>
+      We are glad to have you here. <br>
+      <span class="wish-text">We wish you all the best</span> as you log in and proceed with your details.
+    </p>
+
+    <!-- Change 'login.html' to the name of your form file -->
+    <a href="login.html" class="btn">Proceed to Login</a>
+
+    <div class="footer">
+      © 2026 Academic Test Platform
+    </div>
+  </div>
+
+</body>
+</html>
